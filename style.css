@@ -1,0 +1,193 @@
+ @font-face {
+    font-family: Yekan;
+    src: url('font/Yekan.eot');
+    src: url('font/Yekan.ttf') format('truetype');
+    src: url('font/Yekan.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    background-color: #fef9e6;
+}
+
+/* استایل هدر */
+.header {
+    background: pink;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.5s;
+}
+/* انیمیشن*/
+@keyframes multicolor {
+    0% {background-color: rgb(255, 0, 0);}
+    25% {background-color: rgb(255, 234, 0);}
+    50% {background-color: rgb(0, 255, 72);}
+    100% {background-color: rgb(55, 212, 212);}
+}
+
+.welcom{
+    position:fixed;
+    left: 10px;
+    top: 200px;
+    width: 250px;
+    background-color: rgb(221, 224, 139);
+    border: 3px solid #e5a75b;
+    padding: 15px;
+    direction: ltr;
+    text-align: left;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    font-weight: bold;
+    animation-name: multicolor;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+.header:hover {
+    background: rgb(207, 71, 117);
+   
+}
+.header-title {
+    text-shadow: 3px 3px 7px red;
+    font-size: 32px;
+}
+
+/* منوی ناوبری */
+.navbar {
+    background-color: #6b4c3b;
+    padding: 12px;
+    text-align: center;
+}
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    display: inline-block;
+    transition: all 0.4s linear;
+    border-radius: 10px;
+}
+.nav-link:hover {
+    background-color: #d4a373;
+    color: #3e2a21;
+    border-radius: 25px;
+    
+}
+
+/* بنر متحرک */
+.banner marquee {
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* محصولات */
+.products-title {
+    color: #b34180;
+    font-size: 28px;
+    margin: 30px 0 20px;
+}
+.center {
+    text-align: center;
+}
+.products {
+   
+    justify-content: center;
+    padding: 20px;
+}
+.product-card {
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 5px 5px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    border: 1px solid #ffe0b5;
+     display: inline-block;
+}
+
+.price-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    margin: 8px 0;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 14px;
+}
+
+.new-price {
+    color: #e91e63;
+    font-size: 18px;
+    font-weight: bold;
+}
+.product-card:hover {
+    box-shadow: 8px 8px 20px rgba(0,0,0,0.2);
+    background-color: #fff5e6;
+}
+.product-img {
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+}
+.product-name {
+    color: #c06c4a;
+    margin: 12px 0 5px;
+}
+.product-price {
+    color: #2d6a4f;
+    font-weight: bold;
+}
+.btn-buy {
+    background-color: #ffb347;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-buy:hover {
+    background-color: #ff8c00;
+    color: white;
+}
+
+/* باکس تماس */
+.contact-box {
+    background-color: #e9c46a;
+    padding: 20px;
+    margin: 30px 20px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 3px 3px 10px #b5835a;
+}
+.btn-contact {
+    background-color: #264653;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.btn-contact:hover {
+    background-color: #2a9d8f;
+}
+
+
+/* فوتر */
+.footer {
+    background-color: #6b4c3b;
+    color: white;
+    text-align: center;
+    padding: 60px;
+    margin-top: 40px;
+    font-size: 14px;
+
+}

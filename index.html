@@ -1,0 +1,167 @@
+<html>
+<head>
+   
+    <title>گل‌فروشی بهار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- هدر سایت ت hover و transition -->
+    <div class="header">
+        <h1 class="header-title"> گل‌فروشی بهار </h1>
+        <p>زیبایی طبیعت، در خانه شما</p>
+    </div>
+
+    <!--منو -->
+    <div class="navbar">
+    <a href="#" class="nav-link">صفحه اصلی</a>
+    <a href="#" class="nav-link">محصولات</a>
+    <a href="about.html" target="_blank" class="nav-link">درباره ما</a>
+    <a href="#" class="nav-link">تماس با ما</a>
+</div>
+
+    <!-- بنر  hover -->
+    <div class="banner">
+        <marquee loop="infinite" bgcolor="#FFDAB9" width="100%">
+            <h3> به مناسبت بهار، تمام گلدان‌ها ۲۰٪ تخفیف </h3>
+        </marquee>
+    </div>
+
+   
+    <h2 class="products-title center"> محصولات ویژه ما </h2>
+<div class="welcom">
+    <p> بهار را با گل جشن بگیرید </p> 
+    <p>به ازای هر خرید یک شاخه گل رایگان</p>
+</div>
+    <!-- محصولات    -->
+    <div class="products">
+        <div class="product-card">
+            <img src="image/roz.jpg" alt="گل رز" class="product-img" >
+            <h3 class="product-name">گل رز سرخ</h3>
+            <div class="price-wrapper">
+              <span class="old-price">۱۲۰,۰۰۰ تومان</span>
+              <span class="new-price">۹۶,۰۰۰ تومان</span>
+            </div>
+            <button class="btn-buy" onclick="get()">افزودن به سبد</button>
+        </div>
+        <div class="product-card">
+            <img src="image/photo_2026-06-10_15-54-24.jpg" alt="گل لاله" class="product-img">
+            <h3 class="product-name">لاله هلندی</h3>
+            <p class="product-price">قیمت: ۹۰,۰۰۰ تومان</p>
+            <button class="btn-buy" onclick="get()">افزودن به سبد</button>
+        </div>
+        </div>
+        <div class="product-card">
+            <img src="image/photo_2026-06-10_15-54-16.jpg" alt="گل مریم" class="product-img">
+            <h3 class="product-name">گل مریم</h3>
+            <p class="product-price">قیمت: ۸۰,۰۰۰ تومان</p>
+            <button class="btn-buy" onclick="get()">افزودن به سبد</button>
+        </div>
+        </div>
+        <div class="product-card">
+            <img src="image/photo_2026-06-10_15-54-06.jpg" alt="گل آفتابگردان" class="product-img">
+            <h3 class="product-name">آفتابگردان</h3>
+            <p class="product-price">قیمت: ۱۱۰,۰۰۰ تومان</p>
+            <button class="btn-buy" onclick="get()">افزودن به سبد</button>
+        </div>
+        </div>
+    </div>
+
+   
+</div>
+
+<h2 class="products-title center"> لیست گل‌های ما</h2>
+
+<ul>
+    <li>گل رز سرخ - ۱۲۰,۰۰۰ تومان</li>
+    <li>لاله هلندی - ۹۰,۰۰۰ تومان</li>
+    <li>گل مریم - ۸۰,۰۰۰ تومان</li>
+    <li>آفتابگردان - ۱۱۰,۰۰۰ تومان</li>
+    <li>میخک سفید - ۶۰,۰۰۰ تومان</li>
+    <li>نرگس - ۷۰,۰۰۰ تومان</li>
+</ul>
+<hr>
+<script>
+    var d=new Date();
+    document.write("<p class='welcome'>ساعت فعلی"+d.getHours()+":"+d.getMinutes()+":"+d.getSeconds()+"</p>");
+</script>
+
+<br><br>
+
+<p id="hello"></p>
+<script>
+d=new Date();
+         t=d.getHours()
+         if(t<10)
+         {
+           document.write("<p class='welcome'>Good Morning</p>");
+         }
+         else
+         {
+            document.write("<p class='welcome'>Good Afternoon</p>");
+         }
+        </script>
+
+    <p id="day"></p>
+    <script>
+        var day=new Date().getDay();
+         switch(day)
+         {
+         case 0:
+              document.write("<p class='welcome'>today its Sunday</p>");
+              break;
+         case 1:     
+              document.write("<p class='welcome'>today its Monday</p>");
+              break;
+         case 2:
+              document.write("<p class='welcome'>today its Tuesday</p>");
+              break;
+         case 3:     
+              document.write("<p class='welcome'>today its Wednesday</p>");
+              break;
+         case 4:    
+              document.write("<p class='welcome'>today its Thursday</p>");
+              break;
+         case 5:     
+              document.write("<p class='welcome'>today its Friday</p>");
+              break;
+         case 6:     
+              document.write("<p class='welcome'>today its Saturday</p>");
+              break;
+         default:
+              document.write("<p class='welcome'>Error in processing</p>");
+               
+         }
+    </script>
+
+
+<div class="contact-box">
+    ...
+</div>
+    <!-- بخش اطلاعات  -->
+    <div class="contact-box">
+    <h3>تماس با ما</h3>
+    <p>تلفن: ۰۳۸-۱۲۳۴۵۶۷۸</p>
+    <p>آدرس: شهرکرد، خیابان کاشانی، پلاک ۱۲</p>
+    <button onclick="disp_confirm()" class="btn-contact">خالی کردن سبد</button>
+    <button onclick="showArray()" class="btn-contact">مشاهده سبد خرید</button>
+    <button onclick="showContact()" class="btn-contact">اطلاعات بیشتر</button>
+    <h3>اطلاعات کاربری</h3>
+    <form>
+        اسم: <input type="text" name="text_fname"><br>
+        فامیل: <input type="text" name="text_lname"><br>
+    </form>
+    <h3> ثبت نظر</h3>
+    <button onclick="getComment()">کلیک کنید</button>
+    <h3 id="commentResult" style="background-color: pink; color: blueviolet; margin: 20px; padding: 10px; border-radius: 10px;"></h3>
+</div>
+
+    <!-- فوتر سایت -->
+    <div class="footer">
+        <p> 1405 گل‌فروشی بهار - تمامی حقوق محفوظ است</p>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
